@@ -1,0 +1,24 @@
+# Office 临时文件
+~$*
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+
+# 过程性文件（逆向拆解、临时脚本，不纳入作品集）
+_*.py
+_工作簿逆向拆解_*.md
+_说明文档文本_*.md
